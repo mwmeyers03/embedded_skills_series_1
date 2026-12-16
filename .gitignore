@@ -1,0 +1,6 @@
+/build/
+/embedded_skills_series/Debug/
+/embedded_skills_series/Release/
+*.obj
+*.exe
+/host
